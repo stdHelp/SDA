@@ -1,0 +1,6 @@
+#include <stdio.h>
+
+int rfact(int n) {
+    if (n == 0) return 1;
+    return n * rfact(n - 1);
+}
